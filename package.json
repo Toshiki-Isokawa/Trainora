@@ -3,10 +3,10 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "lint": "eslint"
+    "dev": "next dev",
+    "lint": "eslint",
+    "start": "next start"
   },
   "dependencies": {
     "@aws-sdk/client-s3": "^3.957.0",
@@ -17,7 +17,8 @@
     "next-auth": "^4.24.13",
     "react": "19.2.0",
     "react-dom": "19.2.0",
-    "recharts": "^3.6.0"
+    "recharts": "^3.6.0",
+    "sst": "3.17.38"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4",
